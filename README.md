@@ -67,5 +67,3 @@ Once we are the product page, we get the name of the part, the sku number (curre
 ```
 
 After that, its a relatively simple matter of downloading the zipped `.STEP` file, extracting the file, deleting the zip, and renaming the file. One thing to note: the file's names don't look exactly like the names displayed on the website, as I had to get rid of colons, spaces, and other forbidden characters to get a clean filename. 
-
-> Note: When I uploaded the complete parts folder to Fusion 360 (my CAD software of choice), it said 10 out of the 80 models failed to upload. I'm not sure which ones are the culprits, or if it is just Fusion being fusion,but create an issue or pull request if you've found the problem and/or solution. 
